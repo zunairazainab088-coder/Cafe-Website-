@@ -1,2 +1,12 @@
 # Cafe-Website-
-A simple cafe website featuring a home page, menu and contact page, designed with HTML, CSS and JavaScript
+A simple and elegant cafe website made as a school project.
+# About This Project 
+This website is for a small cafe. Customers can see the menu and find contact details easily.
+# What Is In The Website? 
+-Home Page - Welcome to the cafe.
+-Menu Page - Cappuccino, Hot Chocolate, Chocolate Muffin and Croissant.
+-Contact Page - Location and Phone Number.
+# Technologies Used 
+-HTML - For structure of the website.
+-CSS - For design, colors and layout
+-JavaScript - To make website interactive 
