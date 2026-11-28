@@ -1,0 +1,7 @@
+function welcome() {
+    alert("Thank you for choosing Cozy Cup Café ☕");
+}
+
+function thanks() {
+    alert("Your message has been sent successfully ❤️");
+}

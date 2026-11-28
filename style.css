@@ -1,0 +1,159 @@
+/* ---------- BODY ---------- */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    /* Background image + dark overlay */
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("https://i.pinimg.com/736x/15/ba/ac/15baacfe6269275324c5dca607835bf8.jpg") 
+        no-repeat center center / cover;
+    color: #fff;
+    animation: fadeIn 1.5s ease-in;
+    overflow-x: hidden; /* prevent horizontal scroll */
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    text-align: center;
+    animation: slideDown 1s ease-out;
+    position: relative;
+    z-index: 2;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd699;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    animation: zoomIn 1.5s ease;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+    padding: 10px 25px;
+    background-color: #c19a6b;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+button:hover {
+    background-color: #a87c50;
+    transform: scale(1.1);
+    animation: sparkle 1s infinite;
+}
+
+/* Sparkle effect using pseudo element */
+button::after {
+    content: "✨";
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    font-size: 20px;
+    opacity: 0;
+    animation: sparkleMove 2s infinite;
+}
+
+/* ---------- MENU CARDS ---------- */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    animation: floatUp 1.2s ease;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* ---------- CONTACT ---------- */
+.contact {
+    text-align: center;
+    padding: 80px;
+    animation: fadeIn 2s ease;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: rgba(0,0,0,0.6);
+    text-align: center;
+    padding: 10px;
+}
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes floatUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes sparkle {
+    0%, 100% { text-shadow: 0 0 3px #fff, 0 0 10px #ffd699; }
+    50% { text-shadow: 0 0 10px #fff, 0 0 20px #ffd699; }
+}
+
+@keyframes sparkleMove {
+    0% { top: -10px; left: -10px; opacity: 0; }
+    50% { top: 0px; left: 90px; opacity: 1; }
+    100% { top: -10px; left: 200px; opacity: 0; }
+}
+
+/* ---------- SNOW FALLING EFFECT ---------- */
+.snowflake {
+    position: fixed;
+    top: -10px;
+    color: #fff;
+    font-size: 15px;
+    z-index: 9999;
+    user-select: none;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+}
