@@ -39,6 +39,7 @@ nav a:hover {
 
 /* ---------- HERO ---------- */
 .hero {
+    flex: 1;
     text-align: center;
     padding: 100px 20px;
     animation: zoomIn 1.5s ease;
