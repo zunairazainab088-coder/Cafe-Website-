@@ -308,3 +308,13 @@ img {
         font-size: 15px;
     }
 }
+/* Fix menu card height on laptop and desktop */
+@media (min-width: 481px) {
+    .menu {
+        align-items: center;
+    }
+
+    .card {
+        height: auto;
+    }
+}
