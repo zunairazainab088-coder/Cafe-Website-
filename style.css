@@ -157,3 +157,105 @@ footer {
     0% { transform: translateY(-10px) rotate(0deg); opacity: 1; }
     100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
 }
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablets and smaller screens */
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .menu {
+        padding: 30px 15px;
+        gap: 15px;
+    }
+
+    .card {
+        width: 45%;
+    }
+
+    .contact {
+        padding: 50px 20px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 12px;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px 22px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+        padding: 25px 12px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .contact {
+        padding: 35px 15px;
+    }
+
+    footer {
+        font-size: 13px;
+    }
+}
