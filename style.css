@@ -263,3 +263,28 @@ img {
         font-size: 13px;
     }
 }
+/* ---------- MENU PAGE MOBILE FIX ---------- */
+
+.menu {
+    flex: 1;
+}
+
+/* Mobile screen */
+@media (max-width: 480px) {
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: center;
+        gap: 12px;
+        padding: 20px 10px;
+    }
+
+    .card {
+        width: calc(50% - 12px);
+        max-width: 170px;
+        padding: 15px 8px;
+        font-size: 14px;
+    }
+}
