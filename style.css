@@ -288,3 +288,23 @@ img {
         font-size: 14px;
     }
 }
+/* ---------- CONTACT PAGE MOBILE FIX ---------- */
+
+.contact {
+    flex: 1;
+}
+
+@media (max-width: 480px) {
+
+    .contact {
+        padding: 35px 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contact p {
+        font-size: 15px;
+    }
+}
